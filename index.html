@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Main style -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Media quary  -->
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+    <!--        srart nav              -->
+    <nav id="navbar">
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+            <div class="container d-flex align-items-center">
+                <div class="d-flex align-items-start gap-3 pt-1 ">
+                    <div
+                        class="d-flex justify-content-center align-items-center cont-utensils rounded-circle text-white">
+                        <i class=" fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="nav-title">
+                        <h1 class="m-0">What's For Dinner</h1>
+                        <p>Your daily meal inspiration</p>
+                    </div>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class=" navbar-nav ms-auto align-items-start justify-content-center mb-lg-0 gap-1 fs-5">
+                        <li class="nav-item d-flex align-items-center ms-1 gap-2 ">
+                            <a class="nav-link " aria-current="page" href="#"><i class="fa-solid fa-bookmark"></i></a>
+                            <a class="span">Saved Recipes</a>
+                        </li>
+                        <li class="nav-item d-flex align-items-center ms-1 gap-2  ">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left"></i></a>
+                            <a class="span">Recent</a>
+                        </li>
+                        <li class="nav-item d-flex align-items-center gap-2 ms-1 pb-2">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i></a>
+                            <a class="span">Settings</a>
+                        </li>
+                        <li class="nav-item cont-img d-flex align-items-center gap-2 ">
+                            <img class="w-100 rounded-circle " src="images/imgi_1_avatar-4.jpg" alt="imgi_1_avatar">
+                            <a class="span">Profile</a>
+                        </li>
+
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </nav>
+    <!--        end nav                 -->
+    <main>
+        <section id="sec" class="bg-head-sec py-5 px-4 ">
+            <div id="row-Data" class="container-fluid container-xl  ">
+                <div class="row rounded-5 overflow-hidden">
+                    <div class="col-12 col-lg-5 ">
+                        <div class="cont-img position-relative">
+                            <img class="w-100 h-100 object-fit-cover" src="images/imgi_2_photo-9.jpeg" alt="">
+                            <div
+                                class="cont-icons  bg-white rounded-4 d-flex justify-content-around align-items-center text-center">
+                                <div>
+                                    <p><i class="orange fa-solid fa-clock"></i></p>
+                                    <p class="paragr">Prep Time</p>
+                                    <p class="bold">20 min</p>
+                                </div>
+                                <div>
+                                    <p><i class="red fa-solid fa-fire-burner"></i></p>
+                                    <p class="paragr">Cook Time</p>
+                                    <p class="bold">30 min</p>
+                                </div>
+                                <div>
+                                    <p><i class="blue fa-solid fa-users"></i></p>
+                                    <p class="paragr">Servings</p>
+                                    <p class="bold">4 people</p>
+                                </div>
+                            </div>
+                            <div class="bill-div rounded-pill">
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <span class="bold">4.6</span>
+                                <span class="paragr">(289 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-7 ">
+                        <div class="inner px-5 py-4 bg-white">
+                            <span class="me-2 mb-2 span-green badge rounded-pill">Easy</span>
+                            <span class="span-blue badge rounded-pill ">Asian</span>
+                            <div class="d-flex justify-content-between align-item-start ">
+                                <div class="title">
+                                    <h3>Vegetable Curry</h3>
+                                    <p>Hearty vegetarian curry with coconut milk</p>
+                                </div>
+                                <div class="book-share">
+                                    <div class="book-icon"> <i class=" fa-solid fa-bookmark"></i></div>
+                                    <div class="share-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                                </div>
+                            </div>
+                            <div class=" con-triangle d-flex align-items-center">
+                                <i class="me-3 bg-red fa-solid fa-triangle-exclamation"></i>
+                                <div class="title-triangle">
+                                    <p class="pargraf-1">Extended Preparation Time</p>
+                                    <p class="pargraf-2">This recipe requires more than 45 minutes to prepare. Plan
+                                        accordingly!</p>
+                                </div>
+                            </div>
+                            <div class="nav-tabs my-3 ">
+                                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                            data-bs-target="#pills-home" type="button" role="tab"
+                                            aria-controls="pills-home" aria-selected="true"><i
+                                                class="me-2 fa-solid fa-list-check"></i>Ingredients</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                            data-bs-target="#pills-profile" type="button" role="tab"
+                                            aria-controls="pills-profile" aria-selected="false"> <i
+                                                class="me-2 fa-solid fa-book-open"></i> Instructions </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                            data-bs-target="#pills-contact" type="button" role="tab"
+                                            aria-controls="pills-contact" aria-selected="false"><i
+                                                class="me-2 fa-solid fa-book-open"></i> Nutrition</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-Chef-tab" data-bs-toggle="pill"
+                                            data-bs-target="#pills-Chef" type="button" role="tab"
+                                            aria-controls="pills-Chef" aria-selected="false"><i
+                                                class="me-2 fa-solid fa-book-open"></i> Chef's Tips</button>
+                                    </li>
+
+                                </ul>
+                                <div class=" tab-content" id="pills-tabContent">
+                                    <div class="ingredients p-3 my-4  tab-pane fade show active" id="pills-home"
+                                        role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">1</span>
+                                            <p class="ingred-pargraph">2 potatoes, cubed</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">2</span>
+                                            <p class="ingred-pargraph">1 cauliflower, florets</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">3</span>
+                                            <p class="ingred-pargraph">2 carrots, sliced</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">4</span>
+                                            <p class="ingred-pargraph">1 can chickpeas</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">5</span>
+                                            <p class="ingred-pargraph">400ml coconut milk</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">6</span>
+                                            <p class="ingred-pargraph">3 tablespoons curry powder</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">7</span>
+                                            <p class="ingred-pargraph">1 onion, diced</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">8</span>
+                                            <p class="ingred-pargraph">3 cloves garlic, minced</p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-2 py-2 ">
+                                            <span class="badge rounded-circle bg-orange">9</span>
+                                            <p class="ingred-pargraph">Fresh spinach</p>
+                                        </div>
+
+                                    </div>
+                                    <div class=" instructions  p-3 my-4 tab-pane fade" id="pills-profile"
+                                        role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">1</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry powder, cook for 1 minute.</p>
+                                            </div>
+                                        </div>
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">2</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Add potatoes and carrots, cook for 5
+                                                    minutes.</p>
+                                            </div>
+                                        </div>
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">3</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Pour in coconut milk and 1 cup water. Bring
+                                                    to simmer.</p>
+                                            </div>
+                                        </div>
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">4</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Add cauliflower and chickpeas. Cook for 20
+                                                    minutes until vegetables are tender.</p>
+                                            </div>
+                                        </div>
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">5</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Stir in fresh spinach and cook until wilted.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class=" d-flex align-items-start  gap-3 mb-4">
+                                            <div class="con-number flex-shrink-0">6</div>
+                                            <div>
+                                                <p class="ingred-pargraph ">Serve hot over basmati rice or with naan
+                                                    bread.</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="nutrition p-3 my-4 tab-pane fade" id="pills-contact" role="tabpanel"
+                                        aria-labelledby="pills-contact-tab" tabindex="0">
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-orange"><i
+                                                                class="fa-solid fa-fire"></i></div>
+                                                        <span class="nngred-span">Calories</span>
+                                                    </div>
+                                                    <span class="nutrit-span">380 kcal</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-blue"><i
+                                                                class="fa-solid fa-dumbbell"></i></div>
+                                                        <span class="nngred-span">Protein</span>
+                                                    </div>
+                                                    <span class="nutrit-span">14g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-war"><i
+                                                                class="fa-solid fa-wheat-awn"></i></div>
+                                                        <span class="nngred-span">Carbohydrates</span>
+                                                    </div>
+                                                    <span class="nutrit-span">16g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-bor"><i
+                                                                class="fa-solid fa-droplet"></i> </div>
+                                                        <span class="nngred-span">Fat</span>
+                                                    </div>
+                                                    <span class="nutrit-span">48g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-gree"><i
+                                                                class="fa-solid fa-seedling"></i></div>
+                                                        <span class="nngred-span">Fiber</span>
+                                                    </div>
+                                                    <span class="nutrit-span">12g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <div class="cardi">
+                                                    <div class="d-flex  align-items-center gap-2">
+                                                        <div class="contt-icon bg-color-borren"><i
+                                                                class="fa-solid fa-cube"></i></div>
+                                                        <span class="nngred-span">Sodium</span>
+                                                    </div>
+                                                    <span class="nutrit-span">480mg</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="chef p-3 my-4 tab-pane fade" id="pills-Chef" role="tabpanel"
+                                        aria-labelledby="pills-Chef-tab" tabindex="0">
+                                        <div class="card-c ">
+                                            <i class="fa-solid fa-circle-check color-orange-font"></i>
+                                            <p class="ingred-pargraph">Patience is key - don't rush the onion
+                                                caramelization</p>
+                                        </div>
+                                        <div class="card-c ">
+                                            <i class="fa-solid fa-circle-check color-orange-font"></i>
+                                            <p class="ingred-pargraph">Use good quality beef broth for best flavor</p>
+                                        </div>
+                                        <div class="card-c ">
+                                            <i class="fa-solid fa-circle-check color-orange-font"></i>
+                                            <p class="ingred-pargraph">Gruyère can be substituted with Swiss cheese</p>
+                                        </div>
+                                        <div class="card-c ">
+                                            <i class="fa-solid fa-circle-check color-orange-font"></i>
+                                            <p class="ingred-pargraph">Watch carefully when broiling to avoid burning
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                            <button onclick="genrateNumber()" type="button" class="btn butns shadow-lg"> <i
+                                    class=" pe-2 fa-solid fa-rotate"></i>
+                                TryAnother Recipe</button>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <!-- bootstrap  js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!--  java script  -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

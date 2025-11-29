@@ -1,0 +1,59 @@
+
+@media screen and (min-width:576px) {
+
+.nav-pills .nav-link {
+    font-size: 13px;
+}
+.navbar-nav{
+    
+}
+
+
+}
+
+@media screen and (min-width:768px) {
+.nav-pills .nav-link {
+    font-size: 17px;
+}
+.butns{
+    font-size: 17px;
+    padding: 13px 25px;
+}
+
+}
+
+@media screen and (min-width:992px) {
+    #sec .cont-img{
+    height: 750px;
+    }
+
+#sec .inner .title h3{
+    font-size: 38px;
+}
+#sec .inner .title p{
+    font-size: 19px;
+}
+#navbar .nav-title h1{
+    font-size:26px ;
+    }
+#navbar .nav-title {
+    font-size: 15px;
+}
+.nav-item .span{
+    display: none;
+}
+
+}
+@media screen and (min-width:1200px) {
+.nav-item span{
+    display: none;
+}
+}
+
+@media screen and (min-width:1400px) {
+.nav-item span{
+    display: none;
+}
+}
+
+/* ===========media quary ====================== */
